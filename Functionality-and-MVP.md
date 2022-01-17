@@ -15,16 +15,14 @@ FoodieGram is a social media app built for foodies. Use it to follow your friend
 + News feed reflect most recent posts by friends and posts liked/interacted by with friends
 + Be able to comment on any news feed posts
 + Posts will have CRUD functionality
-### 4. Live map based on addresses from posts about restaurants
-+ Require an address for posts which are reflected on the map
-+ Pins with profile picture of poster, link to the post info
-### 5. Live chat with friends
+### 4. Live chat with friends
 + Utilize websockets for seamless live chat experience
 + Food emojis
-### 6. Search bar for friends and restaurants
+### 5. Search bar for friends and restaurants
 + Takes you to friends profile pages and restaurant pages
 
 
 # Bonus: 
 + General groups for multi-purpose
 + Top foodies based on posts
++ Live map to reflect addresses from posts with descriptive pins
